@@ -15,3 +15,9 @@ function code(){
 }
 
 console.log(code);
+
+
+function log(){
+    console.log("Hello");
+    console.error(log);
+}
